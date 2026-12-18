@@ -347,11 +347,11 @@ h2 span {
 
 .qr-code {
     display: block;
-    width: 120px;
-    height: 120px;
+    width: 90px;
+    height: 90px;
     object-fit: contain;
     background: white;
-    padding: 6px;
+    padding: 5px;
     border-radius: 8px;
     margin: 0 auto;
 }
